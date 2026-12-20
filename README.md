@@ -1,6 +1,6 @@
 # k-search-stem
 
-K0710 · 词干提取 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0710 · 词干提取 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 英语后缀词干提取器，规则剥离 -ing/-ed/-es/-s 后缀并强制最小词干长度>=3，防止短词过度截断。
 
@@ -11,7 +11,7 @@ K0710 · 词干提取 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import search_stem;`：
 
 ```sh
-k add kense-labs/k-search-stem --version "^0.1.0"
+k add kense-labs/k-search-stem --version "^0.1.1"
 k lock
 k audit
 ```

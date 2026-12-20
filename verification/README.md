@@ -1,10 +1,10 @@
 # 有限域契约验证
 
-- 实现提交 `884b54c09def76108e756d854b21710b6d934cea`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `8f15be55cec411c940ef616c96ee17cf299c34a1`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为英语后缀词干提取器，规则剥离 -ing/-ed/-es/-s 后缀并强制最小词干长度>=3，防止短词过度截断。
 - [独立判据及枚举](model.k) 生成 10 个观察值，期望为真的有 9 个，为假的有 1 个。
 - 输入边界为12 组不同长度与后缀词形(running/played/boxes/cats/bed/is/空串)词干提取验证。
-- 契约文件 SHA-256 为 `920d3dc4fa1abc3fd581c01edf8fcd701c9c97a0ab3d22c7609155d36d8028a0`。
+- 契约文件 SHA-256 为 `4d4d6243abc476ef81dfc64546195c5fe39fd554d49b3d7e58b985dfe0495634`。
 
 ## 结果
 
@@ -21,7 +21,7 @@ TLC 穷举前 N−1 和全部 N 个观察值。每个编号由 K 测试程序的
 
 ## 反例
 
-在临时副本把 `    if n >= 6 && core::ends_with_ing(word) {` 改为 `    if n >= 5 && core::ends_with_ing(word) {` 后，第 2 号观察值出现反例。预期 1，实际 1，后置条件 0。模型中反转 Observed 判断也触发 ContractHolds 违规。原始源码未被更改。
+在临时副本把 `    if n >= 6 && search_stem_core::ends_with_ing(word) {` 改为 `    if n >= 5 && search_stem_core::ends_with_ing(word) {` 后，第 2 号观察值出现反例。预期 1，实际 1，后置条件 0。模型中反转 Observed 判断也触发 ContractHolds 违规。原始源码未被更改。
 
 ## 复核
 
