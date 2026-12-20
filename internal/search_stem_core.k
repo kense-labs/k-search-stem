@@ -1,4 +1,4 @@
-namespace core;
+namespace search_stem_core;
 
 import std;
 

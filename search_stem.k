@@ -1,7 +1,7 @@
 namespace search_stem;
 
 import std;
-import .internal.core;
+import .internal.search_stem_core;
 
 struct StemResult {
     ok:       bool = false,
@@ -21,11 +21,11 @@ fn stem_word(word: const u8[:], out: u8[>..]&) -> StemResult {
         return StemResult { ok: false, rc: 1, stem_len: 0, trimmed: 0 };
     }
     var trim: i64 = 0;
-    if n >= 6 && core::ends_with_ing(word) {
+    if n >= 6 && search_stem_core::ends_with_ing(word) {
         trim = 3;
-    } else if n >= 5 && core::ends_with_ed(word) {
+    } else if n >= 5 && search_stem_core::ends_with_ed(word) {
         trim = 2;
-    } else if n >= 5 && core::ends_with_es(word) {
+    } else if n >= 5 && search_stem_core::ends_with_es(word) {
         trim = 2;
     } else if n >= 4 && word[n - 1] == 115 {
         trim = 1;

@@ -1,6 +1,6 @@
 package {
     name = "search_stem"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K0710 K 词干提取 (数据与存储 / 检索与排序)"

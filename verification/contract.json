@@ -2,7 +2,7 @@
   "scope": "英语后缀词干提取器，规则剥离 -ing/-ed/-es/-s 后缀并强制最小词干长度>=3，防止短词过度截断。",
   "domain": "12 组不同长度与后缀词形(running/played/boxes/cats/bed/is/空串)词干提取验证。",
   "mutant": [
-    "    if n >= 6 && core::ends_with_ing(word) {",
-    "    if n >= 5 && core::ends_with_ing(word) {"
+    "    if n >= 6 && search_stem_core::ends_with_ing(word) {",
+    "    if n >= 5 && search_stem_core::ends_with_ing(word) {"
   ]
 }
