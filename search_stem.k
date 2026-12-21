@@ -10,12 +10,12 @@ struct StemResult {
     trimmed:  i64  = 0,
 }
 
-fn stem_diagnostic(rc: i64) -> const u8[:] {
+inline fn stem_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "empty word cannot be stemmed";
 }
 
-fn stem_word(word: const u8[:], out: u8[>..]&) -> StemResult {
+inline fn stem_word(word: const u8[:], out: u8[>..]&) -> StemResult {
     let n = word.len;
     if n == 0 {
         return StemResult { ok: false, rc: 1, stem_len: 0, trimmed: 0 };
