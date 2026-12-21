@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `f68bcbf149a091606da8fb8ea083687dc9822e3e`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `3b84f02d9923895ce328cfe12a0cbdebcdccf461`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为英语后缀词干提取器，规则剥离 -ing/-ed/-es/-s 后缀并强制最小词干长度>=3，防止短词过度截断。
 - [独立判据及枚举](model.k) 生成 10 个观察值，期望为真的有 9 个，为假的有 1 个。
 - 输入边界为12 组不同长度与后缀词形(running/played/boxes/cats/bed/is/空串)词干提取验证。
